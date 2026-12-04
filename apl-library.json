@@ -1,0 +1,20 @@
+{
+  "name": "sdl2",
+  "package": "pysdl2",
+  "version": "1.0.0",
+  "title": "مكتبة sdl2 — مكتبة SDL2 للرسوميات والصوت للغة APL",
+  "description": "مكتبة SDL2 للرسوميات والصوت. كلمات عربية للغة APL تلف حزمة sdl2.",
+  "entry": "sdl2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pysdl2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sdl2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sdl2"
+}
